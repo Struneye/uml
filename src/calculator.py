@@ -1,6 +1,6 @@
 def add(a, b):
     """加法函数"""
-    return a + b + 1  # 故意引入的错误：多加1
+    return a + b
 
 def subtract(a, b):
     """减法函数"""
@@ -18,5 +18,5 @@ def divide(a, b):
 
 if __name__ == "__main__":
     # 测试代码
-    print("加法测试:", add(5, 3))  # 这里会错误地输出9而不是8
+    print("加法测试:", add(5, 3))
     print("减法测试:", subtract(10, 4))
